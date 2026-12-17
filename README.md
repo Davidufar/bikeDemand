@@ -1,5 +1,8 @@
 # VeloCast 🚲
-# Strictly for educational purposes, subject : AI and Machine learning - UFAR
+# Strictly for educational purposes
+# Algorithms and programming Languages - UFAR
+# Made by David Kirakosyan
+# professor Varazdat Avetisyan
 **End-to-End Multi-City Bike-Share Demand Forecasting Pipeline**
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
