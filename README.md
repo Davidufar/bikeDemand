@@ -1,5 +1,5 @@
 # VeloCast 🚲
-
+# Strictly for educational purposes
 **End-to-End Multi-City Bike-Share Demand Forecasting Pipeline**
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
